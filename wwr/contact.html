@@ -30,11 +30,11 @@
             <div class="contact-details">
                 <h2>Reach us now</h2>
                 <p><strong>Address:</strong>123 River Road, Salmon, ID 83467</p>
-                <P><strong>Phone:</strong> 08154942505</P>
+                <p><strong>Phone:</strong> 08154942505</p>
                 <p><strong>Email:</strong>info@whitewaterrafting.com</p>
             </div>
             <div class="map-container">
-                <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d37858.58149678761!2d-113.92248777919272!3d45.149515249364455!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x5358369e194f3415%3A0x9ad899d4e848e3ed!2sIdaho%20River%20Adventures%20%7C%20Salmon%20River%20Rafting!5e0!3m2!1sen!2sng!4v1795877559787!5m2!1sen!2sng" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="strict-origin-when-cross-origin">
+                <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d37858.58149678761!2d-113.92248777919272!3d45.149515249364455!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x5358369e194f3415%3A0x9ad899d4e848e3ed!2sIdaho%20River%20Adventures%20%7C%20Salmon%20River%20Rafting!5e0!3m2!1sen!2sng!4v1795877559787!5m2!1sen!2sng" width="600" height="450" allowfullscreen="" loading="lazy" referrerpolicy="strict-origin-when-cross-origin">
 
                 </iframe>
         </section>
@@ -57,32 +57,44 @@
         </section>
         <section class="contact-form-section">
             <h2>Send Us a Message</h2>
+
+
             <form action="#" method="post">
                 <div class="form-item">
-                    <label for="username">Your Email Address:</label>
+                    <label for="username">Your Name:</label>
+                    <input type="text" id="username" name="username" required>
+                </div>
+                <div class="form-item">
+                    <label for="useremail">Your Email Address:</label>
                     <input type="email" id="useremail" name="useremail" required>
                 </div>
+
                 <fieldset class="form-item">
                     <legend>Purpose of Message:</legend>
                     <div>
-                        <input type="radio" id="inquiry" name="Purpose" value="General inquiry">
+                        <input type="radio" id="inquiry" name="purpose" value="General inquiry">
                         <label for="inquiry">General Inquires</label>
                     </div>
                     <div>
-                        <input type="radio" id="reservation" name="Purpose" value="Reservation Question">
+                        <input type="radio" id="reservation" name="purpose" value="Reservation Question">
                         <label for="reservation">Reservation Question</label>
                     </div>
                     <div>
-                        <input type="radio" id="suggestion" name="Purpose" value="Website Suggestion">
+                        <input type="radio" id="suggestion" name="purpose" value="Website Suggestion">
                         <label for="suggestion">Website Suggestion:</label>
                     </div>
                 </fieldset>
+
+
                 <div class="form-item">
                     <label for="Message">Your Message:</label>
-                    <textarea id="Message" name="Message" rows="5" required></textarea>
+                    <textarea id="message" name="message" rows="5" required></textarea>
                 </div>
+
+
                 <div class="form-items checkbox-items">
                     <input type="checkbox" id="newsletter" name="newsletter">
+                    <label for="newsletter">Please subscribe me to the monthly newsletter.</label>
                 </div>
                 <button type="submit">Send Message</button>
             </form>
